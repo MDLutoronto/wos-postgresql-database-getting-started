@@ -25,7 +25,7 @@ This is an excellent dataset for use in bibliometrics and citation analysis rese
 The Web of Science Raw Data (XML) and this PostgreSQL database are intended for academic study, research, teaching, and administrative use at the University of Toronto. The data is restricted to University of Toronto faculty, students, researchers, and staff. It is strictly forbidden to use this dataset or derivatives of this dataset for commercial or non-University of Toronto specific use. Distribution of this data or derivatives, is prohibited.
 
 ## Access
-In order to access the database, you must first gain access to the high performance computing environment through a [multi-step process](https://mdlutoronto.github.io/postgresql-databases-access/) to create the appropriate account (Initial account creation may take a few days.).
+In order to access the database, you must first gain access to the high performance computing environment through a [multi-step process](https://mdlutoronto.github.io/postgresql-databases-access/) to create the appropriate account (Initial account creation may take a few days).
 
 The Raw Data XML is also available if you require it for another use case. If so, contact us and we can arrange delivery. 
 
