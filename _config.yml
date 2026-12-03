@@ -1,5 +1,5 @@
 ## Site settings
-title: "Web of Science PostgreSQL Database"
+title: "Web of Science Raw Data (XML) and PostgreSQL Database"
 description: "Workshops and guides from the Map & Data Library, University of Toronto"
 url: "https://mdlutoronto.github.io" # the base hostname & protocol for your site
 baseurl: "/wos-postgresql-database-getting-started" # the subpath of your site, e.g. /blog
